@@ -16,7 +16,7 @@ export default function SignupPage() {
   const [success, setSuccess] = useState(false);
   const [resending, setResending] = useState(false);
   const [role, setRole] = useState<'student' | 'admin' | 'teacher'>('student');
-  const router = useRouter();
+  // const router = useRouter();
 
   const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();

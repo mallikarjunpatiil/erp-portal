@@ -7,6 +7,9 @@ CREATE TABLE IF NOT EXISTS public.profiles (
   name TEXT,
   email TEXT,
   role TEXT DEFAULT 'student',
+  usn TEXT,
+  roll_number INTEGER,
+  phone TEXT,
   created_at TIMESTAMP WITH TIME ZONE DEFAULT timezone('utc'::text, now()) NOT NULL
 );
 
